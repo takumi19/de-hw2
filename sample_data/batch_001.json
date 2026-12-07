@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "us6000pgsd",
+      "properties": {
+        "time": 1735706358208,
+        "updated": 1738368000000,
+        "mag": 5.5,
+        "place": "153 km S of Isangel, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.3819,
+          -20.9273,
+          22.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us6000pgtj",
+      "properties": {
+        "time": 1735718987701,
+        "updated": 1738368000000,
+        "mag": 5.0,
+        "place": "13 km NW of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0976,
+          9.0855,
+          10.0
+        ]
+      }
+    }
+  ]
+}

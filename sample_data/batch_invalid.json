@@ -1,0 +1,41 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo-bad",
+      "properties": {
+        "time": 1735706358208,
+        "updated": 1738627200000,
+        "mag": 5.5,
+        "place": "Тестовая строка"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.3819,
+          -120,
+          22.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-bad",
+      "properties": {
+        "time": 1735706358208,
+        "updated": 1738627200000,
+        "mag": 5.5,
+        "place": "Тестовый дубль"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.3819,
+          -20,
+          22.0
+        ]
+      }
+    }
+  ]
+}

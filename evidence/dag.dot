@@ -1,0 +1,9 @@
+digraph usgs_earthquakes {
+	graph [label=usgs_earthquakes labelloc=t rankdir=LR]
+	extract [color="#000000" fillcolor="#ffefeb" label=extract shape=rectangle style="filled,rounded"]
+	merge_ods [color="#000000" fillcolor="#ffefeb" label=merge_ods shape=rectangle style="filled,rounded"]
+	validate [color="#000000" fillcolor="#ffefeb" label=validate shape=rectangle style="filled,rounded"]
+	extract -> validate
+	validate -> merge_ods
+}
+
