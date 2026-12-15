@@ -103,7 +103,17 @@ def usgs_earthquakes():
         log.info("ODS batch=%s revisions_added=%s events_rebuilt=%s replay=%s",
                  batch_id, revisions, events, replay)
 
-    merge_ods(validate(extract()))
+    @task
+    def refresh_mart() -> None:
+        with warehouse_cursor() as cursor:
+            cursor.execute("SELECT dm.refresh_daily()")
+            days = cursor.fetchone()[0]
+            cursor.execute("SELECT dm.check_daily()")
+            cursor.execute("SELECT count(*), coalesce(sum(events), 0) FROM dm.daily")
+            groups, events = cursor.fetchone()
+        log.info("DM days_refreshed=%s groups=%s events=%s checks=OK", days, groups, events)
+
+    merge_ods(validate(extract())) >> refresh_mart()
 
 
 usgs_earthquakes()

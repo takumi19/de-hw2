@@ -1,0 +1,2687 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735734382490,
+        "updated": 1742247243040,
+        "mag": 5.1,
+        "place": "74 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.6971,
+          -3.7219,
+          10
+        ]
+      },
+      "id": "us6000pgup"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735739304752,
+        "updated": 1742247244040,
+        "mag": 6.1,
+        "place": "South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.7059,
+          -56.4095,
+          70
+        ]
+      },
+      "id": "us6000pgv4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735756071182,
+        "updated": 1742247247040,
+        "mag": 5.3,
+        "place": "southeast of Easter Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.6636,
+          -36.1244,
+          10
+        ]
+      },
+      "id": "us6000pgx1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735766861595,
+        "updated": 1742247250040,
+        "mag": 5.2,
+        "place": "southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.0574,
+          -42.4343,
+          10
+        ]
+      },
+      "id": "us6000pgy5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735780264639,
+        "updated": 1742247251040,
+        "mag": 5.1,
+        "place": "111 km E of ‘Ohonua, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.8784,
+          -21.3225,
+          10
+        ]
+      },
+      "id": "us6000pgz5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735786457931,
+        "updated": 1742247252040,
+        "mag": 5.5,
+        "place": "Balleny Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.7048,
+          -62.3342,
+          10
+        ]
+      },
+      "id": "us6000pgzq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735795943434,
+        "updated": 1742247253040,
+        "mag": 5.1,
+        "place": "110 km SE of Modisi, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.1945,
+          -0.2006,
+          56.271
+        ]
+      },
+      "id": "us6000ph0e"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735801599333,
+        "updated": 1742247254040,
+        "mag": 5.4,
+        "place": "72 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.7189,
+          -3.7199,
+          10
+        ]
+      },
+      "id": "us6000ph16"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735803690364,
+        "updated": 1742247254040,
+        "mag": 5.1,
+        "place": "33 km N of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1383,
+          9.2824,
+          10
+        ]
+      },
+      "id": "us6000ph1c"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735833427193,
+        "updated": 1742247257040,
+        "mag": 5,
+        "place": "66 km WNW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.6398,
+          -3.9094,
+          19.054
+        ]
+      },
+      "id": "us6000ph9f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735850615253,
+        "updated": 1742247259040,
+        "mag": 6.1,
+        "place": "84 km NNW of Calama, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.1069,
+          -21.7109,
+          99
+        ]
+      },
+      "id": "us6000phap"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735852706833,
+        "updated": 1742247259040,
+        "mag": 5.4,
+        "place": "52 km NNE of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.2761,
+          9.4426,
+          10
+        ]
+      },
+      "id": "us6000phb3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735868848923,
+        "updated": 1742247261040,
+        "mag": 5.1,
+        "place": "71 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.7104,
+          -3.7423,
+          10
+        ]
+      },
+      "id": "us6000phc9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735871597419,
+        "updated": 1742247262040,
+        "mag": 5.5,
+        "place": "South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.9578,
+          -58.7696,
+          86
+        ]
+      },
+      "id": "us6000phce"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735878758138,
+        "updated": 1742247263040,
+        "mag": 5,
+        "place": "128 km SE of Phek, India"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.5118,
+          24.9577,
+          154.635
+        ]
+      },
+      "id": "us6000phdf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735914436790,
+        "updated": 1742247267040,
+        "mag": 5.2,
+        "place": "19 km NW of Metahāra, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.7855,
+          9.0119,
+          10
+        ]
+      },
+      "id": "us6000phl5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735923706324,
+        "updated": 1742247268040,
+        "mag": 5.5,
+        "place": "45 km NNE of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.3457,
+          9.3575,
+          10
+        ]
+      },
+      "id": "us6000phnz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735944926242,
+        "updated": 1742247271040,
+        "mag": 5,
+        "place": "Southwest Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.4991,
+          -27.9633,
+          10
+        ]
+      },
+      "id": "us6000phr5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1735951941078,
+        "updated": 1742247271040,
+        "mag": 5.7,
+        "place": "52 km N of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1219,
+          9.4591,
+          8
+        ]
+      },
+      "id": "us6000phrk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736021145606,
+        "updated": 1742247279040,
+        "mag": 5,
+        "place": "35 km N of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.1365,
+          9.2988,
+          10
+        ]
+      },
+      "id": "us6000phw1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736029417252,
+        "updated": 1742247280040,
+        "mag": 5.3,
+        "place": "7 km E of Lakatoro, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.4828,
+          -16.1014,
+          36.934
+        ]
+      },
+      "id": "us6000phws"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736068602355,
+        "updated": 1742247284040,
+        "mag": 5.1,
+        "place": "40 km ENE of Pondaguitan, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5325,
+          6.4682,
+          132.697
+        ]
+      },
+      "id": "us6000phz2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736097525784,
+        "updated": 1784300743759,
+        "mag": 6.2,
+        "place": "56 km SSE of La Libertad, El Salvador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.1775,
+          13.0007,
+          46
+        ]
+      },
+      "id": "us6000pi09"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736097883116,
+        "updated": 1742247286040,
+        "mag": 5,
+        "place": "73 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.6914,
+          -3.7391,
+          10
+        ]
+      },
+      "id": "us6000pi0k"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736124731514,
+        "updated": 1742247289040,
+        "mag": 5.2,
+        "place": "31 km S of Kirakira, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161.868,
+          -10.734,
+          97.196
+        ]
+      },
+      "id": "us6000pi39"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736177206849,
+        "updated": 1742247296040,
+        "mag": 5.2,
+        "place": "Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.0306,
+          33.4298,
+          10
+        ]
+      },
+      "id": "us6000pi67"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736181879772,
+        "updated": 1742247297040,
+        "mag": 5.1,
+        "place": "113 km E of Hasaki, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.081,
+          35.8134,
+          10
+        ]
+      },
+      "id": "us6000pi7a"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736182790092,
+        "updated": 1742247297040,
+        "mag": 5.2,
+        "place": "77 km SSW of Fīrūzābād, Iran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.3922,
+          28.1592,
+          10
+        ]
+      },
+      "id": "us6000pi7c"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736198445820,
+        "updated": 1742247299040,
+        "mag": 5,
+        "place": "43 km WSW of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.9443,
+          -17.9111,
+          35
+        ]
+      },
+      "id": "us6000pi8v"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736211916734,
+        "updated": 1754895022632,
+        "mag": 7.1,
+        "place": "2025 Southern Tibetan Plateau Earthquake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.3781,
+          28.6036,
+          10
+        ]
+      },
+      "id": "us6000pi9w"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736212153529,
+        "updated": 1742247300040,
+        "mag": 5.4,
+        "place": "96 km NNE of Lobuche, Nepal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.1968,
+          28.7537,
+          10
+        ]
+      },
+      "id": "us6000pks1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736212254880,
+        "updated": 1742247300040,
+        "mag": 5.2,
+        "place": "100 km NNE of Lobuche, Nepal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.1343,
+          28.8057,
+          10
+        ]
+      },
+      "id": "us6000pks6"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736212407197,
+        "updated": 1742247300040,
+        "mag": 5.2,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.4659,
+          28.4421,
+          10
+        ]
+      },
+      "id": "us6000pia7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736212482239,
+        "updated": 1742247301040,
+        "mag": 5.2,
+        "place": "83 km NE of Lobuche, Nepal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.356,
+          28.5282,
+          10
+        ]
+      },
+      "id": "us6000pkpp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736213065911,
+        "updated": 1742247301040,
+        "mag": 5,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.4575,
+          28.4845,
+          10
+        ]
+      },
+      "id": "us6000piak"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736213833647,
+        "updated": 1742247302040,
+        "mag": 5,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.2321,
+          28.7969,
+          10
+        ]
+      },
+      "id": "us6000piar"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736223330187,
+        "updated": 1742247306040,
+        "mag": 5,
+        "place": "Fiji region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.843,
+          -17.6376,
+          370.004
+        ]
+      },
+      "id": "us6000pic9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736238690553,
+        "updated": 1742247308040,
+        "mag": 5.6,
+        "place": "Izu Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.4289,
+          31.6194,
+          358
+        ]
+      },
+      "id": "us6000pida"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736267939524,
+        "updated": 1742247311040,
+        "mag": 5.2,
+        "place": "Mid-Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.9555,
+          -37.6508,
+          10
+        ]
+      },
+      "id": "us6000pifb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736270628611,
+        "updated": 1742247311040,
+        "mag": 5.3,
+        "place": "Volcano Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.0996,
+          24.2827,
+          534.482
+        ]
+      },
+      "id": "us6000pife"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736272341671,
+        "updated": 1742247312040,
+        "mag": 5,
+        "place": "38 km NNW of Komodo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.3325,
+          -8.2744,
+          10
+        ]
+      },
+      "id": "us6000pifl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736297608175,
+        "updated": 1742504085040,
+        "mag": 5.3,
+        "place": "12 km WNW of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0639,
+          9.0271,
+          10
+        ]
+      },
+      "id": "us6000pihw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736308281676,
+        "updated": 1742504086040,
+        "mag": 5,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.3648,
+          28.4359,
+          10
+        ]
+      },
+      "id": "us6000piij"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736322262866,
+        "updated": 1742504087040,
+        "mag": 5.5,
+        "place": "Southern Qinghai, China"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.4685,
+          34.8006,
+          10
+        ]
+      },
+      "id": "us6000pijd"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736345759970,
+        "updated": 1742504088040,
+        "mag": 5,
+        "place": "Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.0308,
+          53.1123,
+          10
+        ]
+      },
+      "id": "us6000piks"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736371886393,
+        "updated": 1742504090040,
+        "mag": 5.3,
+        "place": "Drake Passage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.3142,
+          -59.8945,
+          10
+        ]
+      },
+      "id": "us6000piqu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736390638720,
+        "updated": 1742504091040,
+        "mag": 5,
+        "place": "93 km SW of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.6443,
+          -18.2902,
+          10
+        ]
+      },
+      "id": "us6000pisp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736440305323,
+        "updated": 1742504095040,
+        "mag": 5.8,
+        "place": "10 km E of Acajutla, El Salvador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7339,
+          13.599,
+          95
+        ]
+      },
+      "id": "us6000pixh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736472880147,
+        "updated": 1742504098040,
+        "mag": 5.3,
+        "place": "81 km WNW of Pangai, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.0999,
+          -19.6161,
+          11.931
+        ]
+      },
+      "id": "us6000pj2q"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736496872949,
+        "updated": 1742504099040,
+        "mag": 5.6,
+        "place": "31 km SSW of Bahía Solano, Colombia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4683,
+          5.9461,
+          18
+        ]
+      },
+      "id": "us6000pj4s"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736519493406,
+        "updated": 1742504101040,
+        "mag": 5.2,
+        "place": "southeast of Easter Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.8916,
+          -35.9604,
+          10
+        ]
+      },
+      "id": "us6000pj66"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736554740999,
+        "updated": 1742504104040,
+        "mag": 5.2,
+        "place": "39 km NNW of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0117,
+          9.3085,
+          10
+        ]
+      },
+      "id": "us6000pjby"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736581909299,
+        "updated": 1768118521549,
+        "mag": 5,
+        "place": "29 km NE of Yigo Village, Guam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0762,
+          13.7311,
+          99.185
+        ]
+      },
+      "id": "us6000pjed"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736608784936,
+        "updated": 1742504108040,
+        "mag": 5.2,
+        "place": "19 km NNE of Metahāra, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.9906,
+          9.0553,
+          10
+        ]
+      },
+      "id": "us6000pjfb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736626408437,
+        "updated": 1742504109040,
+        "mag": 5.1,
+        "place": "74 km ESE of Hihifo, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.1676,
+          -16.2385,
+          35
+        ]
+      },
+      "id": "us6000pjg2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736626875676,
+        "updated": 1742504109040,
+        "mag": 5,
+        "place": "south of the Kermadec Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.7964,
+          -32.4958,
+          10
+        ]
+      },
+      "id": "us6000pjg3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736670769944,
+        "updated": 1781277871551,
+        "mag": 6.2,
+        "place": "18 km SE of Aquila, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3631,
+          18.5019,
+          39
+        ]
+      },
+      "id": "us6000pjig"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736694237239,
+        "updated": 1742504114040,
+        "mag": 5,
+        "place": "237 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.4485,
+          -17.8504,
+          608.249
+        ]
+      },
+      "id": "us6000pjk4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736727587641,
+        "updated": 1742504117040,
+        "mag": 5.4,
+        "place": "20 km W of Taguisa, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.8527,
+          6.6712,
+          541.546
+        ]
+      },
+      "id": "us6000pjlq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736734854549,
+        "updated": 1747257868768,
+        "mag": 5,
+        "place": "16 km SE of Eloy Alfaro, Ecuador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7517,
+          -2.2781,
+          90.55
+        ]
+      },
+      "id": "us6000pjm2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736752084121,
+        "updated": 1742504119040,
+        "mag": 5,
+        "place": "53 km N of Lae, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.9358,
+          -6.2425,
+          67.616
+        ]
+      },
+      "id": "us6000pjn2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736768469141,
+        "updated": 1742504120040,
+        "mag": 5,
+        "place": "23 km SW of Burias, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0964,
+          5.5763,
+          37.472
+        ]
+      },
+      "id": "us6000pjnv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736770772252,
+        "updated": 1768562492548,
+        "mag": 6.8,
+        "place": "15 km SE of Miyazaki, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.5525,
+          31.8326,
+          39
+        ]
+      },
+      "id": "us6000pjny"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736771046542,
+        "updated": 1742504121040,
+        "mag": 5.4,
+        "place": "central Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.2157,
+          7.1442,
+          10
+        ]
+      },
+      "id": "us6000pjp4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736772877585,
+        "updated": 1742504121040,
+        "mag": 5,
+        "place": "111 km WSW of Abepura, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6574,
+          -2.8165,
+          51.782
+        ]
+      },
+      "id": "us6000pjp8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736773057995,
+        "updated": 1742504121040,
+        "mag": 5,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.3079,
+          28.405,
+          10
+        ]
+      },
+      "id": "us6000pjp9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736773102257,
+        "updated": 1742504121040,
+        "mag": 5.1,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.4058,
+          28.4815,
+          10
+        ]
+      },
+      "id": "us6000pjpb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736784897255,
+        "updated": 1742504122040,
+        "mag": 5.2,
+        "place": "24 km ESE of Takanabe, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.7181,
+          32.0119,
+          40.319
+        ]
+      },
+      "id": "us6000pjqa"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736790728992,
+        "updated": 1742504122040,
+        "mag": 5,
+        "place": "Southwest Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.9047,
+          -31.5501,
+          10
+        ]
+      },
+      "id": "us6000pjqv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736827942044,
+        "updated": 1742504125040,
+        "mag": 5,
+        "place": "178 km WSW of Hihifo, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.4253,
+          -16.2905,
+          322.588
+        ]
+      },
+      "id": "us6000pjvf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736841921537,
+        "updated": 1742504126040,
+        "mag": 5.2,
+        "place": "115 km SSE of Akureyri, Iceland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.4925,
+          64.6751,
+          10
+        ]
+      },
+      "id": "us6000pjw8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736863763297,
+        "updated": 1742504127040,
+        "mag": 5.2,
+        "place": "central East Pacific Rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.9945,
+          -4.5162,
+          10
+        ]
+      },
+      "id": "us6000pjx0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736866556553,
+        "updated": 1742504128040,
+        "mag": 5,
+        "place": "19 km SE of Metahāra, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0596,
+          8.7904,
+          10
+        ]
+      },
+      "id": "us6000pjx5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736874759509,
+        "updated": 1742504129040,
+        "mag": 5.3,
+        "place": "43 km ENE of Nichinan, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.8103,
+          31.7088,
+          37.94
+        ]
+      },
+      "id": "us6000pjxl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736881324457,
+        "updated": 1742504129040,
+        "mag": 5.6,
+        "place": "central Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.4561,
+          7.2664,
+          10
+        ]
+      },
+      "id": "us6000pjym"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736883624723,
+        "updated": 1742504130040,
+        "mag": 5.1,
+        "place": "73 km NW of Kimbe, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.6962,
+          -5.0573,
+          391.805
+        ]
+      },
+      "id": "us6000pjz0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736906919540,
+        "updated": 1743286359040,
+        "mag": 5,
+        "place": "30 km ESE of Vanimo, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.5504,
+          -2.7914,
+          16.416
+        ]
+      },
+      "id": "us6000pk28"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736914847191,
+        "updated": 1743286359040,
+        "mag": 5.1,
+        "place": "Kermadec Islands, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.0407,
+          -30.5465,
+          40.572
+        ]
+      },
+      "id": "us6000pk2k"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736926340793,
+        "updated": 1743286360040,
+        "mag": 5,
+        "place": "39 km NNW of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.2086,
+          -17.3939,
+          74.892
+        ]
+      },
+      "id": "us6000pk3x"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736942796533,
+        "updated": 1743286360040,
+        "mag": 5.1,
+        "place": "South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -29.3834,
+          -55.7231,
+          10
+        ]
+      },
+      "id": "us6000pk50"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1736977021080,
+        "updated": 1743286360040,
+        "mag": 5.7,
+        "place": "26 km SE of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.9976,
+          -10.8585,
+          42
+        ]
+      },
+      "id": "us6000pk9u"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737034052356,
+        "updated": 1743286361040,
+        "mag": 5,
+        "place": "147 km S of Isangel, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.2452,
+          -20.8697,
+          28.656
+        ]
+      },
+      "id": "us6000pkeg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737076218502,
+        "updated": 1743286361040,
+        "mag": 5,
+        "place": "southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.7576,
+          -25.3379,
+          10
+        ]
+      },
+      "id": "us6000pkla"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737104152080,
+        "updated": 1743286361040,
+        "mag": 5,
+        "place": "4 km NNE of Talacogon, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.8032,
+          8.4942,
+          10
+        ]
+      },
+      "id": "us6000pkld"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737138116835,
+        "updated": 1743286362040,
+        "mag": 5,
+        "place": "87 km SW of Panguna, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.9649,
+          -6.9158,
+          10
+        ]
+      },
+      "id": "us6000pksw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737189466200,
+        "updated": 1743286362040,
+        "mag": 5.1,
+        "place": "106 km SW of Ternate, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7355,
+          0.077,
+          57.508
+        ]
+      },
+      "id": "us6000pkwy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737228689159,
+        "updated": 1743286363040,
+        "mag": 5,
+        "place": "65 km NE of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4363,
+          24.9047,
+          10
+        ]
+      },
+      "id": "us6000pkzc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737229458024,
+        "updated": 1743286363040,
+        "mag": 5,
+        "place": "69 km NE of Yonakuni, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.4511,
+          24.9397,
+          10
+        ]
+      },
+      "id": "us6000pkzg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737242138446,
+        "updated": 1743286363040,
+        "mag": 5,
+        "place": "Macquarie Island region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.36,
+          -58.5247,
+          10
+        ]
+      },
+      "id": "us6000pl09"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737352630327,
+        "updated": 1743286364040,
+        "mag": 5,
+        "place": "217 km SW of Port Blair, India"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.6307,
+          10.0412,
+          10
+        ]
+      },
+      "id": "us6000pl6c"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737362322816,
+        "updated": 1743286364040,
+        "mag": 5.5,
+        "place": "62 km S of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.8611,
+          -11.2826,
+          36.358
+        ]
+      },
+      "id": "us6000pl6q"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737369778290,
+        "updated": 1743286364040,
+        "mag": 5.4,
+        "place": "6 km WSW of Talisay, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5676,
+          13.9035,
+          100
+        ]
+      },
+      "id": "us6000pl78"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737372036839,
+        "updated": 1743286364040,
+        "mag": 5.3,
+        "place": "Nicobar Islands, India region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.5683,
+          7.4323,
+          10
+        ]
+      },
+      "id": "us6000pl7f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737384373061,
+        "updated": 1743286368040,
+        "mag": 5.2,
+        "place": "Easter Island region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.7931,
+          -23.9012,
+          10
+        ]
+      },
+      "id": "us7000pa2l"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737384577811,
+        "updated": 1743286364040,
+        "mag": 5.3,
+        "place": "Easter Island region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.0023,
+          -23.793,
+          10
+        ]
+      },
+      "id": "us6000pl89"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737389846812,
+        "updated": 1790552740387,
+        "mag": 6,
+        "place": "10 km NE of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5448,
+          23.1816,
+          16
+        ]
+      },
+      "id": "us6000pl8h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737390384700,
+        "updated": 1743286364040,
+        "mag": 5.1,
+        "place": "2 km WNW of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4374,
+          23.134,
+          10
+        ]
+      },
+      "id": "us6000pl8l"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737406991864,
+        "updated": 1743286365040,
+        "mag": 5,
+        "place": "Southern Tibetan Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.5651,
+          28.3855,
+          10
+        ]
+      },
+      "id": "us6000plbf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737436416180,
+        "updated": 1743286365040,
+        "mag": 5.2,
+        "place": "southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.1569,
+          -27.7265,
+          10
+        ]
+      },
+      "id": "us6000pld9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737437771488,
+        "updated": 1743286365040,
+        "mag": 5.1,
+        "place": "southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.3529,
+          -27.4672,
+          10
+        ]
+      },
+      "id": "us6000plde"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737438470406,
+        "updated": 1768975080657,
+        "mag": 5.5,
+        "place": "33 km WNW of Agat Village, Guam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.3602,
+          13.4452,
+          130
+        ]
+      },
+      "id": "us6000pldf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737439514046,
+        "updated": 1743286365040,
+        "mag": 5.5,
+        "place": "southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.4234,
+          -27.5196,
+          10
+        ]
+      },
+      "id": "us6000pldh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737457044197,
+        "updated": 1743286365040,
+        "mag": 5.2,
+        "place": "94 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.4789,
+          -3.6903,
+          10
+        ]
+      },
+      "id": "us6000plei"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737458129924,
+        "updated": 1743286365040,
+        "mag": 5.5,
+        "place": "83 km NW of Rabaul, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.551,
+          -3.7665,
+          10
+        ]
+      },
+      "id": "us6000plel"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737460503769,
+        "updated": 1784318399857,
+        "mag": 5.2,
+        "place": "126 km S of Unalaska, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.6507,
+          52.7426,
+          10
+        ]
+      },
+      "id": "us6000plew"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737466817709,
+        "updated": 1743286365040,
+        "mag": 5.3,
+        "place": "134 km ESE of La Rivera, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.2944,
+          23.3555,
+          10
+        ]
+      },
+      "id": "us6000plfb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737485301736,
+        "updated": 1743286366040,
+        "mag": 5.1,
+        "place": "71 km SSE of Hengchun, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0111,
+          21.4057,
+          11.338
+        ]
+      },
+      "id": "us6000plh9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737489651944,
+        "updated": 1743286366040,
+        "mag": 5.3,
+        "place": "173 km SE of Lorengau, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.4775,
+          -3.0273,
+          10
+        ]
+      },
+      "id": "us6000plhj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737491923257,
+        "updated": 1743286366040,
+        "mag": 5,
+        "place": "4 km SW of Behram, Turkey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2965,
+          39.4605,
+          5.618
+        ]
+      },
+      "id": "us6000plhn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737495888844,
+        "updated": 1743286366040,
+        "mag": 5.1,
+        "place": "19 km NW of Āwash, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.0616,
+          9.1223,
+          10
+        ]
+      },
+      "id": "us6000pli7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737539270724,
+        "updated": 1744149657040,
+        "mag": 5,
+        "place": "107 km NE of Tadine, New Caledonia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.5583,
+          -20.8169,
+          10
+        ]
+      },
+      "id": "us6000plk7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737570368550,
+        "updated": 1744149657040,
+        "mag": 5.3,
+        "place": "southeast Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2975,
+          -42.0886,
+          10
+        ]
+      },
+      "id": "us6000plnf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737589186093,
+        "updated": 1744149657040,
+        "mag": 5.7,
+        "place": "3 km NNW of San Francisco, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.1492,
+          10.0899,
+          9
+        ]
+      },
+      "id": "us6000plql"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737603676038,
+        "updated": 1744149658040,
+        "mag": 5.4,
+        "place": "8 km E of Siocon, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.2079,
+          7.7025,
+          62.013
+        ]
+      },
+      "id": "us6000plrc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737609773957,
+        "updated": 1744149658040,
+        "mag": 5,
+        "place": "14 km N of Metahāra, Ethiopia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.9173,
+          9.0286,
+          10
+        ]
+      },
+      "id": "us6000plrr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737630842382,
+        "updated": 1744149658040,
+        "mag": 5.6,
+        "place": "190 km NE of Sola, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.8952,
+          -12.7706,
+          598
+        ]
+      },
+      "id": "us6000plst"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737660216273,
+        "updated": 1744149658040,
+        "mag": 5,
+        "place": "104 km E of Wāngjing, India"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.093,
+          24.6223,
+          117.542
+        ]
+      },
+      "id": "us6000plwf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737692815449,
+        "updated": 1744149659040,
+        "mag": 5,
+        "place": "West Chile Rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.0291,
+          -41.4878,
+          10
+        ]
+      },
+      "id": "us6000plzg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737735545056,
+        "updated": 1744149659040,
+        "mag": 5.3,
+        "place": "75 km ESE of Palca, Peru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.3145,
+          -18.0678,
+          122.665
+        ]
+      },
+      "id": "us6000pm4b"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737743211860,
+        "updated": 1744149659040,
+        "mag": 5.7,
+        "place": "150 km S of Kavieng, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7581,
+          -3.9381,
+          10
+        ]
+      },
+      "id": "us6000pm5y"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737805757031,
+        "updated": 1744149660040,
+        "mag": 5.1,
+        "place": "14 km NNW of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3972,
+          23.2435,
+          10
+        ]
+      },
+      "id": "us6000pmaf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737848332789,
+        "updated": 1744149660040,
+        "mag": 5.2,
+        "place": "2 km SW of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4471,
+          23.1079,
+          10
+        ]
+      },
+      "id": "us6000pmct"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737872018139,
+        "updated": 1744149660040,
+        "mag": 5.3,
+        "place": "24 km W of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.0872,
+          -17.7001,
+          47.197
+        ]
+      },
+      "id": "us6000pme3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737890640496,
+        "updated": 1744149660040,
+        "mag": 5.2,
+        "place": "South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.4654,
+          -59.6215,
+          91.382
+        ]
+      },
+      "id": "us6000pmf5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737898651811,
+        "updated": 1744149660040,
+        "mag": 5.1,
+        "place": "96 km E of Petropavlovsk-Kamchatsky, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          160.054,
+          53.1558,
+          56.129
+        ]
+      },
+      "id": "us6000pmfn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737926559188,
+        "updated": 1744149661040,
+        "mag": 5,
+        "place": "122 km NW of Gizo, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.9675,
+          -7.4257,
+          35
+        ]
+      },
+      "id": "us6000pmgl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737931153301,
+        "updated": 1784318563263,
+        "mag": 5.6,
+        "place": "86 km SSW of Unalaska, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -167.2003,
+          53.2062,
+          59
+        ]
+      },
+      "id": "us6000pmgt"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737937129485,
+        "updated": 1744149661040,
+        "mag": 5,
+        "place": "71 km ENE of Donggang, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.0882,
+          22.7251,
+          10
+        ]
+      },
+      "id": "us6000pmhf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737960903657,
+        "updated": 1744149661040,
+        "mag": 5.1,
+        "place": "24 km W of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.0815,
+          -17.7376,
+          35
+        ]
+      },
+      "id": "us6000pmix"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1737989483500,
+        "updated": 1769526092273,
+        "mag": 5.3,
+        "place": "Pagan region, Northern Mariana Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.0169,
+          18.0413,
+          143.939
+        ]
+      },
+      "id": "us6000pmjt"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738024150021,
+        "updated": 1744149662040,
+        "mag": 5.1,
+        "place": "southeast of Easter Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.539,
+          -41.1647,
+          10
+        ]
+      },
+      "id": "us6000pmpi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738025988054,
+        "updated": 1744149662040,
+        "mag": 5.6,
+        "place": "southeast of Easter Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.224,
+          -41.1978,
+          10
+        ]
+      },
+      "id": "us6000pmpq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738040968930,
+        "updated": 1744149662040,
+        "mag": 5,
+        "place": "58 km S of Paracas, Peru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2983,
+          -14.3941,
+          12.355
+        ]
+      },
+      "id": "us6000pmqh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738047158866,
+        "updated": 1744149662040,
+        "mag": 5.8,
+        "place": "Kermadec Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.486,
+          -28.0098,
+          13
+        ]
+      },
+      "id": "us6000pmqw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738059813946,
+        "updated": 1744149662040,
+        "mag": 5.2,
+        "place": "Kermadec Islands, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.067,
+          -30.3993,
+          62.824
+        ]
+      },
+      "id": "us6000pmrw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738059992394,
+        "updated": 1744149662040,
+        "mag": 5.2,
+        "place": "22 km NE of Kopuaranga, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.886,
+          -40.7113,
+          46.425
+        ]
+      },
+      "id": "us6000pmru"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738076014578,
+        "updated": 1744149662040,
+        "mag": 5.4,
+        "place": "208 km W of Gorontalo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1903,
+          0.4934,
+          99.753
+        ]
+      },
+      "id": "us6000pmsr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738098388350,
+        "updated": 1744149662040,
+        "mag": 5,
+        "place": "13 km N of Neiafu, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.964,
+          -18.5354,
+          38.759
+        ]
+      },
+      "id": "us7000p9p7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738111841149,
+        "updated": 1744750523040,
+        "mag": 5,
+        "place": "71 km W of Kendari, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.8691,
+          -3.9642,
+          10.08
+        ]
+      },
+      "id": "us7000p9qm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738114379462,
+        "updated": 1744750523040,
+        "mag": 5.2,
+        "place": "South Atlantic Ocean"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.5824,
+          -53.41,
+          10
+        ]
+      },
+      "id": "us7000p9qx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738203113748,
+        "updated": 1744750524040,
+        "mag": 5.1,
+        "place": "12 km ENE of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5775,
+          23.1643,
+          10
+        ]
+      },
+      "id": "us7000p9yj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738203503443,
+        "updated": 1744750524040,
+        "mag": 5.1,
+        "place": "128 km SE of Sanana, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.848,
+          -2.8186,
+          10
+        ]
+      },
+      "id": "us7000p9yk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738212008488,
+        "updated": 1784317563964,
+        "mag": 5.2,
+        "place": "13 km WSW of Takotna, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.323,
+          62.9564,
+          10.4
+        ]
+      },
+      "id": "ak0251doqqfp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738221377282,
+        "updated": 1744750524040,
+        "mag": 5,
+        "place": "12 km ENE of Yujing, Taiwan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5711,
+          23.163,
+          10
+        ]
+      },
+      "id": "us7000p9zz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738314290646,
+        "updated": 1744750525040,
+        "mag": 5.7,
+        "place": "central Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.1449,
+          0.4304,
+          10
+        ]
+      },
+      "id": "us7000pa8p"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738321421859,
+        "updated": 1744750525040,
+        "mag": 5.7,
+        "place": "58 km SSE of Blangpidie, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          97.1235,
+          3.2918,
+          53
+        ]
+      },
+      "id": "us7000pa9d"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738325050579,
+        "updated": 1744750525040,
+        "mag": 5.4,
+        "place": "145 km E of Kirakira, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163.2435,
+          -10.5642,
+          10
+        ]
+      },
+      "id": "us7000paai"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738339087004,
+        "updated": 1744750525040,
+        "mag": 5,
+        "place": "Kermadec Islands, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.9371,
+          -30.7211,
+          10
+        ]
+      },
+      "id": "us7000pabn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": 1738364548845,
+        "updated": 1744750526040,
+        "mag": 5.5,
+        "place": "32 km W of Archidona, Ecuador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.0956,
+          -0.8609,
+          8
+        ]
+      },
+      "id": "us7000pahy"
+    }
+  ]
+}

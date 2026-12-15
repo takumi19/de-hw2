@@ -1,0 +1,297 @@
+{
+  "uid": "usgs-daily",
+  "title": "Землетрясения  ·  январь 2025  /  M ≥ 5",
+  "schemaVersion": 40,
+  "editable": false,
+  "timezone": "utc",
+  "timepicker": {
+    "hidden": true
+  },
+  "time": {
+    "from": "2025-01-01T00:00:00Z",
+    "to": "2025-01-31T23:59:59Z"
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "depth",
+        "label": "Глубина",
+        "type": "query",
+        "query": "SELECT DISTINCT depth_band FROM dm.daily ORDER BY 1",
+        "datasource": {
+          "type": "postgres",
+          "uid": "earthquakes"
+        },
+        "includeAll": true,
+        "multi": true,
+        "refresh": 1,
+        "current": {
+          "text": "All",
+          "value": "$__all"
+        },
+        "options": []
+      }
+    ]
+  },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Землетрясения · шт.",
+      "type": "stat",
+      "description": "Сумма числа событий в выбранных группах.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "earthquakes"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT coalesce(sum(events),0) AS events FROM dm.daily WHERE day BETWEEN '2025-01-01' AND '2025-01-31' AND depth_band IN (${depth:sqlstring})",
+          "datasource": {
+            "type": "postgres",
+            "uid": "earthquakes"
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Максимальная магнитуда",
+      "type": "stat",
+      "description": "Наибольшая магнитуда среди выбранных событий.",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "earthquakes"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT max(max_mag) AS magnitude FROM dm.daily WHERE day BETWEEN '2025-01-01' AND '2025-01-31' AND depth_band IN (${depth:sqlstring})",
+          "datasource": {
+            "type": "postgres",
+            "uid": "earthquakes"
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "orange"
+          },
+          "decimals": 1
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Средняя глубина · км",
+      "type": "stat",
+      "description": "Сумма глубин, делённая на число событий.",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "earthquakes"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT round(sum(depth_sum)/nullif(sum(events),0),2) AS depth FROM dm.daily WHERE day BETWEEN '2025-01-01' AND '2025-01-31' AND depth_band IN (${depth:sqlstring})",
+          "datasource": {
+            "type": "postgres",
+            "uid": "earthquakes"
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "green"
+          },
+          "decimals": 2
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value"
+      }
+    },
+    {
+      "id": 4,
+      "title": "События по дням · шт., UTC",
+      "type": "barchart",
+      "description": "Дни без событий в выбранных группах показаны с нулём.",
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 24,
+        "h": 9
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "earthquakes"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT to_char(d.day, 'DD.MM') AS \"День\", coalesce(sum(m.events), 0)::bigint AS \"События\"\nFROM generate_series(date '2025-01-01', date '2025-01-31', interval '1 day') AS d(day)\nLEFT JOIN dm.daily m ON m.day = d.day::date AND m.depth_band IN (${depth:sqlstring})\nGROUP BY d.day ORDER BY d.day",
+          "datasource": {
+            "type": "postgres",
+            "uid": "earthquakes"
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "orientation": "vertical",
+        "showValue": "always",
+        "legend": {
+          "showLegend": false
+        },
+        "barWidth": 0.8,
+        "groupWidth": 0.82,
+        "xTickLabelRotation": 0
+      }
+    },
+    {
+      "id": 5,
+      "title": "По глубине · мелкие [0, 70), средние [70, 300), глубокие от 300 км",
+      "type": "table",
+      "description": "",
+      "gridPos": {
+        "x": 0,
+        "y": 13,
+        "w": 24,
+        "h": 6
+      },
+      "datasource": {
+        "type": "postgres",
+        "uid": "earthquakes"
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "rawQuery": true,
+          "format": "table",
+          "rawSql": "SELECT depth_band AS \"Группа\",sum(events)::bigint AS \"События, шт.\",max(max_mag) AS \"Макс. магнитуда\", round(sum(depth_sum)/sum(events),2) AS \"Ср. глубина, км\"  FROM dm.daily WHERE day BETWEEN '2025-01-01' AND '2025-01-31' AND depth_band IN (${depth:sqlstring}) GROUP BY depth_band ORDER BY sum(events) DESC",
+          "datasource": {
+            "type": "postgres",
+            "uid": "earthquakes"
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Макс. магнитуда"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "Ср. глубина, км"
+            },
+            "properties": [
+              {
+                "id": "decimals",
+                "value": 2
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "showHeader": true
+      }
+    }
+  ]
+}

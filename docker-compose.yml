@@ -33,6 +33,40 @@ services:
       - postgres_data:/var/lib/postgresql/data
       - ./sql/01_init.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
 
+  mart-init:
+    image: postgres:16
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      BI_PASSWORD: ${BI_PASSWORD:-local_reader}
+    volumes:
+      - ./sql:/sql:ro
+    command: [psql, -h, postgres, -U, airflow, -d, airflow, -v, ON_ERROR_STOP=1, -f, /sql/03_mart.sql]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  grafana:
+    image: grafana/grafana:11.5.2
+    ports:
+      - "127.0.0.1:${GRAFANA_PORT:-13003}:3000"
+    environment:
+      BI_PASSWORD: ${BI_PASSWORD:-local_reader}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-local_grafana}
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_USERS_DEFAULT_THEME: light
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/provisioning/dashboards/seismic.json
+    volumes:
+      - ./grafana:/etc/grafana/provisioning:ro
+    depends_on:
+      mart-init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, http://127.0.0.1:3000/api/health]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
   airflow-init:
     <<: *airflow
     environment:
@@ -50,6 +84,8 @@ services:
     <<: *airflow
     command: scheduler
     depends_on:
+      mart-init:
+        condition: service_completed_successfully
       airflow-init:
         condition: service_completed_successfully
     healthcheck:
